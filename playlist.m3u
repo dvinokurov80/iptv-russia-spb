@@ -11,8 +11,6 @@ https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
 https://shift03.isp.bg/RTVi/index.m3u8
 #EXTINF:-1 tvg-id="2301" tvg-logo="https://i.imgur.com/EMmGnjV.png" tvg-name="Shopping Live" group-title="Общероссийские",Shopping Live
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="timeless-dizi" tvg-logo="https://i.imgur.com/s3Sqd4L.png" tvg-name="Timeless Dizi Channel" group-title="Общероссийские",Timeless Dizi Channel Россия
-https://allinonereborn2.online/xc/index.php?id=293310
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vLpm8tN.png" tvg-name="TV BRICS Russian" group-title="Общероссийские",TV BRICS Russian
 http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sbuSefI.png" tvg-name="TV PRO" group-title="Общероссийские",TV PRO
@@ -276,7 +274,7 @@ https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="267" tvg-name="TV 1000 Русское кино" group-title="Фильмы и сериалы",viju TV1000 русское
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="3961" tvg-logo="https://i.imgur.com/NqHla2V.png" tvg-name="А2" group-title="Фильмы и сериалы",А2
-http://31.148.48.15/A2/index.m3u8
+http://58.147.140.106:8000/play/a0jj/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/146OgfU.png" tvg-name="Альфа Синема" group-title="Фильмы и сериалы",Альфа Синема
 https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
 #EXTINF:-1 tvg-id="1395" tvg-logo="https://i.imgur.com/YLQRnXt.png" tvg-name="BollywooD HD" group-title="Фильмы и сериалы",Болливуд HD
@@ -375,6 +373,8 @@ https://cityeden.catcast.tv/content/45268/index.m3u8
 https://cityeden.catcast.tv/content/41333/index.m3u8
 #EXTINF:-1 tvg-id="cityedem-telenov" tvg-logo="https://i.imgur.com/mT5liTh.png" tvg-name="Сити Эдем - Теленовелла" group-title="Фильмы и сериалы",Сити Эдем ТелеНовелла
 https://cityeden.catcast.tv/content/46209/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" tvg-name="Скорая помощь" group-title="Фильмы и сериалы",Скорая помощь
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-gorkogo" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg" tvg-name="Смотрим 100% Горького" group-title="Фильмы и сериалы",Смотрим 100% Горького
 https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-klassika" tvg-logo="https://i.imgur.com/aASNpKq.png" tvg-name="Смотрим 100% Классика" group-title="Фильмы и сериалы",Смотрим 100% Классика
@@ -383,6 +383,8 @@ https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
 https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-muzhskoe" tvg-logo="https://i.imgur.com/UY3fjYU.png" tvg-name="Смотрим 100% Мужское" group-title="Фильмы и сериалы",Смотрим 100% Мужское
 https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
+#EXTINF:-1 tvg-id="smotrim-100-serial" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg" tvg-name="Смотрим 100% Сериал" group-title="Фильмы и сериалы",Смотрим 100% Сериал
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
 #EXTINF:-1 tvg-logo="https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg" tvg-name="Смотрим Честный Детектив" group-title="Фильмы и сериалы",Смотрим Честный Детектив
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="309" tvg-logo="https://i.imgur.com/nSmSnH6.png" tvg-name="ТВ 21" group-title="Фильмы и сериалы",ТВ 21
